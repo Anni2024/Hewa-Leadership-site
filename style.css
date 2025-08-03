@@ -1,0 +1,216 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #FFD700; /* Yellow background */
+  color: #8B4513; /* Brown text */
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header Styles */
+header {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.logo {
+  max-width: 200px;
+  height: auto;
+  transition: transform 0.3s;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+/* Navigation Styles */
+nav {
+  background-color: #8B4513; /* Brown */
+  padding: 10px 0;
+  margin-bottom: 20px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: #FFD700; /* Yellow */
+  text-decoration: none;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+  background-color: #A0522D; /* Darker brown */
+}
+
+/* Main Content Styles */
+main {
+  background-color: #FFF8DC; /* Light yellow */
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2, h3 {
+  color: #8B4513; /* Brown */
+  margin-bottom: 15px;
+}
+
+/* Home Page Styles */
+.team-photo img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.motto, .vision, .agreement {
+  margin-bottom: 30px;
+  padding: 15px;
+  background-color: #FFE4B5; /* Light orange */
+  border-radius: 8px;
+}
+
+.agreement ul {
+  list-style-position: inside;
+  margin-left: 20px;
+}
+
+.agreement li {
+  margin-bottom: 8px;
+}
+
+/* Concerns Page Styles */
+.concerns-form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #8B4513;
+  border-radius: 5px;
+  background-color: #FFF8DC;
+}
+
+.form-group textarea {
+  height: 150px;
+}
+
+button[type="submit"] {
+  background-color: #8B4513;
+  color: #FFD700;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+  background-color: #A0522D;
+}
+
+.contact-details {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #8B4513;
+}
+
+/* Events Page Styles */
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.event {
+  background-color: #FFE4B5;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 5px solid #8B4513;
+}
+
+.event .date,
+.event .time,
+.event .location {
+  margin-bottom: 5px;
+  font-style: italic;
+}
+
+/* Announcements Page Styles */
+.announcement {
+  background-color: #FFE4B5;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.announcement.new {
+  border: 2px solid #8B4513;
+}
+
+.announcement .date {
+  color: #A0522D;
+  font-size: 0.9em;
+  margin-bottom: 10px;
+}
+
+/* Footer Styles */
+footer {
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 20px;
+  border-top: 1px solid #8B4513;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  nav ul li {
+    margin: 5px 0;
+  }
+  
+  .calendar {
+    grid-template-columns: 1fr;
+  }
+}
